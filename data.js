@@ -1,12 +1,12 @@
 /* Portfolio-derived career data. See docs/SOURCE_NOTES.md for provenance. */
 window.CAREER = {
  realms:[
- {id:'linux',name:'LINUX CITADEL',short:'Linux & Hosting',x:155,y:125,color:'#ba91ff',desc:'L3 Linux managed applications and hosting support at Liquid Web / Nexcess; RHCE Linux administration and infrastructure work at Rackspace.',skills:['Linux','RHEL','cPanel','Plesk','Apache','Nginx'],url:'https://blairyfairy.github.io/BlairPage/'},
- {id:'cloud',name:'CLOUD SPIRE',short:'Cloud & IaaS',x:500,y:95,color:'#70d9fa',desc:'Cloud support at UpCloud, AWS and OpenStack infrastructure, plus freelance cloud engineering.',skills:['AWS','OpenStack','EC2','S3','VPC','IaaS'],url:'https://blairyfairy.github.io/BlairPage/'},
- {id:'database',name:'DATA VAULT',short:'Database Engineering',x:845,y:125,color:'#ffb86b',desc:'Associate DBA technical services at Percona, supporting MySQL, MariaDB, Percona Server and MongoDB.',skills:['MySQL','MariaDB','Percona','MongoDB','Galera','Redis'],url:'https://blairyfairy.github.io/BlairPage/'},
- {id:'commerce',name:'COMMERCE PORT',short:'Web & E-commerce',x:155,y:425,color:'#f4a0c3',desc:'AWS, Magento, WordPress and WooCommerce work spanning infrastructure and application delivery.',skills:['WordPress','WooCommerce','Magento','PHP','Web Performance'],url:'https://blairyfairy.github.io/BlairPage/'},
- {id:'automation',name:'AUTOMATION FORGE',short:'DevOps & Reliability',x:500,y:455,color:'#a8f0ad',desc:'Production operations, automation, monitoring, troubleshooting and incident response across hosting and cloud.',skills:['Ansible','Docker','Kubernetes','Terraform','Monitoring','Incident Response'],url:'https://blairyfairy.github.io/BlairPage/'},
- {id:'origin',name:'ORIGIN GUILD',short:'Game Server Origins',x:845,y:425,color:'#f1d58a',desc:'Private Ragnarok Online game-server administrator and developer, 2005–2013, with server hosting and scripting experience.',skills:['Game Servers','Scripting','Server Administration','Community Operations'],url:'https://blairyfairy.github.io/BlairPage/'}
+ {id:'linux',name:'LINUX CITADEL',short:'Linux & Hosting',x:155,y:125,color:'#ba91ff',desc:'L3 Linux managed applications and hosting support at Liquid Web / Nexcess; RHCE Linux administration and infrastructure work at Rackspace.',skills:['Linux','RHEL','cPanel','Plesk','Apache','Nginx'],url:'https://blairpage.github.io/BlairPage/'},
+ {id:'cloud',name:'CLOUD SPIRE',short:'Cloud & IaaS',x:500,y:95,color:'#70d9fa',desc:'Cloud support at UpCloud, AWS and OpenStack infrastructure, plus freelance cloud engineering.',skills:['AWS','OpenStack','EC2','S3','VPC','IaaS'],url:'https://blairpage.github.io/BlairPage/'},
+ {id:'database',name:'DATA VAULT',short:'Database Engineering',x:845,y:125,color:'#ffb86b',desc:'Associate DBA technical services at Percona, supporting MySQL, MariaDB, Percona Server and MongoDB.',skills:['MySQL','MariaDB','Percona','MongoDB','Galera','Redis'],url:'https://blairpage.github.io/BlairPage/'},
+ {id:'commerce',name:'COMMERCE PORT',short:'Web & E-commerce',x:155,y:425,color:'#f4a0c3',desc:'AWS, Magento, WordPress and WooCommerce work spanning infrastructure and application delivery.',skills:['WordPress','WooCommerce','Magento','PHP','Web Performance'],url:'https://blairpage.github.io/BlairPage/'},
+ {id:'automation',name:'AUTOMATION FORGE',short:'DevOps & Reliability',x:500,y:455,color:'#a8f0ad',desc:'Production operations, automation, monitoring, troubleshooting and incident response across hosting and cloud.',skills:['Ansible','Docker','Kubernetes','Terraform','Monitoring','Incident Response'],url:'https://blairpage.github.io/BlairPage/'},
+ {id:'origin',name:'ORIGIN GUILD',short:'Game Server Origins',x:845,y:425,color:'#f1d58a',desc:'Private Ragnarok Online game-server administrator and developer, 2005–2013, with server hosting and scripting experience.',skills:['Game Servers','Scripting','Server Administration','Community Operations'],url:'https://blairpage.github.io/BlairPage/'}
  ],
  jobs:[
  ['2021–2025','Liquid Web · Nexcess','L3 Linux Managed Applications & Hosting Support Engineer'],
@@ -19,12 +19,12 @@ window.CAREER = {
  ['2014–2016','SydneyKrey','AWS WooCommerce WordPress Full Stack Developer']
  ],
  credentials:[
- ['AWS / Credly','AWS knowledge and certification badges are featured in the source portfolio. Open the résumé for official verification links.','https://blairyfairy.github.io/BlairPage/#credly'],
- ['Linux Academy','71+ badges, labs and quizzes listed in the technical training section.','https://blairyfairy.github.io/BlairPage/'],
- ['Asana','Workflow Specialist and Administrator certifications listed as issued October 2026.','https://blairyfairy.github.io/BlairPage/'],
- ['University of the People','Business administration education; consult the original portfolio for precise degree status.','https://blairyfairy.github.io/BlairPage/'],
- ['MongoDB University','MongoDB training and course history.','https://blairyfairy.github.io/BlairPage/'],
- ['Rackspace Cloud University','Technical training in cloud, databases and e-commerce.','https://blairyfairy.github.io/BlairPage/']
+ ['AWS / Credly','AWS knowledge and certification badges are featured in the source portfolio. Open the résumé for official verification links.','https://blairpage.github.io/BlairPage/#credly'],
+ ['Linux Academy','71+ badges, labs and quizzes listed in the technical training section.','https://blairpage.github.io/BlairPage/'],
+ ['Asana','Workflow Specialist and Administrator certifications listed as issued October 2026.','https://blairpage.github.io/BlairPage/'],
+ ['University of the People','Business administration education; consult the original portfolio for precise degree status.','https://blairpage.github.io/BlairPage/'],
+ ['MongoDB University','MongoDB training and course history.','https://blairpage.github.io/BlairPage/'],
+ ['Rackspace Cloud University','Technical training in cloud, databases and e-commerce.','https://blairpage.github.io/BlairPage/']
  ],
  missions:[
  {id:'m1',realm:'linux',title:'The Unreachable Web Server',level:'Linux · Beginner',story:'A simulated web application returns connection refused. Which check is the best first diagnostic step?',answers:['Delete the application files and redeploy','Check service status, listening ports, and relevant logs','Disable the host firewall permanently'],correct:1,why:'Service status, socket listeners and logs help establish whether the issue is a stopped service, binding problem or network rule.'},

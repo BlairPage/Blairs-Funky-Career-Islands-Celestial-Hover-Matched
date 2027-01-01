@@ -21,7 +21,7 @@ Collect stars, discover random presents with effects, avoid roaming bugs, restor
 2. Upload **the contents** of this folder (not the containing folder) to the root of the `main` branch. `index.html` must be in the root.
 3. Go to **Settings → Pages → Build and deployment**.
 4. Select **Deploy from a branch**, then `main` and `/(root)`. Save.
-5. Visit `https://blairyfairy.github.io/Blairs-Funky-Career-Islands/` after deployment finishes.
+5. Visit `https://blairpage.github.io/Blairs-Funky-Career-Islands/` after deployment finishes.
 
 The game uses plain HTML, CSS and JavaScript. There is **no build step, dependency, API key, paid asset, or backend**. You can also upload the static files to itch.io as an HTML5 game.
 
